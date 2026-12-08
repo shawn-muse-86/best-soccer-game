@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0b1f14; color: #eaf5ec; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+#wrap { max-width: 1000px; margin: 0 auto; padding: 16px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+h1 { font-size: 22px; letter-spacing: .5px; }
+#scoreboard { display: flex; align-items: center; gap: 14px; background: #123524; border: 1px solid #2c5b40; border-radius: 10px; padding: 8px 16px; font-size: 18px; }
+#scoreboard b { font-size: 24px; }
+#clock { font-variant-numeric: tabular-nums; font-weight: 700; background: #0b1f14; border-radius: 6px; padding: 2px 10px; }
+.team.blue { color: #7db8ff; }
+.team.red { color: #ff8a7a; }
+#stage { position: relative; margin-top: 12px; border: 3px solid #2c5b40; border-radius: 12px; overflow: hidden; }
+canvas { display: block; width: 100%; height: auto; background: #2e8b57; }
+#banner { position: absolute; left: 50%; top: 38%; transform: translate(-50%, -50%); font-size: 56px; font-weight: 800; color: #ffd94d; text-shadow: 0 3px 0 #7a5b00, 0 6px 18px rgba(0,0,0,.6); pointer-events: none; }
+#banner.hidden { display: none; }
+#overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; background: rgba(6, 26, 15, .82); padding: 24px; }
+#overlay.hidden { display: none; }
+#overlay h2 { font-size: 40px; }
+#overlay p { line-height: 1.6; color: #cfe8d4; max-width: 560px; }
+#start-btn { font-size: 18px; font-weight: 700; padding: 12px 28px; border: 0; border-radius: 999px; background: #ffd94d; color: #3a2c00; cursor: pointer; }
+#start-btn:hover { filter: brightness(1.08); }
+footer { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; color: #9dc4a8; font-size: 14px; flex-wrap: wrap; }

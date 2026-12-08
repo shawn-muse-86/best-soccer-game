@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WoWo Cup — Mini Soccer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header>
+    <h1>⚽ WoWo Cup — Mini Soccer</h1>
+    <div id="scoreboard">
+      <span class="team blue">BLUE <b id="score-blue">0</b></span>
+      <span id="clock">02:00</span>
+      <span class="team red"><b id="score-red">0</b> RED</span>
+    </div>
+  </header>
+  <div id="stage">
+    <canvas id="game" width="960" height="600"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="overlay">
+      <h2>WoWo Cup</h2>
+      <p>Blue is you. First whistle blows when you press <b>Enter</b> or click <b>Kick off</b>.</p>
+      <p>Move: <b>WASD / Arrow keys</b> &nbsp;·&nbsp; Shoot: <b>Space</b> &nbsp;·&nbsp; Switch player: <b>Tab</b><br>
+      Mouse: click the pitch to run there &nbsp;·&nbsp; Pause: <b>P</b> &nbsp;·&nbsp; Restart: <b>R</b></p>
+      <p>2-minute match. Most goals wins. No network needed — this file plays fully offline.</p>
+      <button id="start-btn">Kick off</button>
+    </div>
+  </div>
+  <footer>
+    <span>Blue attacks → &nbsp;·&nbsp; Red attacks ←</span>
+    <span id="status">Press Enter to kick off</span>
+  </footer>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
